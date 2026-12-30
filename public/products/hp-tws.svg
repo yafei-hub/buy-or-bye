@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs><linearGradient id="hp-tws-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset="1" stop-color="#d9d4c8"/></linearGradient><linearGradient id="hp-tws-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a36b"/><stop offset="1" stop-color="#d9d4c8"/></linearGradient></defs>
+  
+  <ellipse cx="240" cy="270" rx="120" ry="11" fill="#1c2431" opacity=".10"/>
+  
+  <rect x="196" y="128" width="150" height="118" rx="46" fill="url(#hp-tws-s)"/>
+  <path d="M196 168 h150" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+  <rect x="236" y="218" width="70" height="8" rx="4" fill="#000" opacity=".16"/>
+  <circle cx="271" cy="154" r="11" fill="#c9a36b" opacity=".9"/>
+  <g>
+    <ellipse cx="138" cy="150" rx="30" ry="34" fill="url(#hp-tws-a)"/>
+    <rect x="128" y="172" width="22" height="70" rx="11" fill="url(#hp-tws-a)"/>
+    <ellipse cx="146" cy="140" rx="9" ry="12" fill="#fff" opacity=".35"/>
+  </g>
+  <g>
+    <ellipse cx="346" cy="150" rx="30" ry="34" fill="url(#hp-tws-s)"/>
+    <rect x="334" y="172" width="22" height="70" rx="11" fill="url(#hp-tws-s)"/>
+    <ellipse cx="354" cy="140" rx="9" ry="12" fill="#fff" opacity=".35"/>
+  </g>
+</svg>

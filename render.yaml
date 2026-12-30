@@ -1,0 +1,12 @@
+# Render 蓝图（可选）：连接 Git 仓库后可直接识别本文件，用 Docker 部署免费实例
+services:
+  - type: web
+    name: buy-or-bye
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: BB_DB_PATH
+        value: /app/data/app.db

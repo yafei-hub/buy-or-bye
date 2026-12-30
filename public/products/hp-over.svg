@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs><linearGradient id="hp-over-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39465c"/><stop offset="1" stop-color="#252e3e"/></linearGradient><linearGradient id="hp-over-p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d5d78"/><stop offset="1" stop-color="#252e3e"/></linearGradient></defs>
+  
+  <ellipse cx="240" cy="270" rx="120" ry="11" fill="#1c2431" opacity=".10"/>
+  
+  <path d="M152 172 C152 66 328 66 328 172" fill="none" stroke="url(#hp-over-b)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M166 150 C176 92 304 92 314 150" fill="none" stroke="#c9a36b" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <rect x="120" y="148" width="74" height="114" rx="34" fill="url(#hp-over-b)"/>
+  <rect x="286" y="148" width="74" height="114" rx="34" fill="url(#hp-over-b)"/>
+  <rect x="140" y="166" width="44" height="80" rx="22" fill="url(#hp-over-p)"/>
+  <rect x="296" y="166" width="44" height="80" rx="22" fill="url(#hp-over-p)"/>
+  <rect x="128" y="172" width="7" height="66" rx="3.5" fill="#fff" opacity=".22"/>
+  <rect x="294" y="172" width="7" height="66" rx="3.5" fill="#fff" opacity=".22"/>
+  <circle cx="157" cy="152" r="5" fill="#c9a36b"/>
+  <circle cx="323" cy="152" r="5" fill="#c9a36b"/>
+</svg>

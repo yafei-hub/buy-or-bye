@@ -1,0 +1,16 @@
+node_modules
+.next
+data
+docs
+scripts
+tests
+*.log
+.env.local
+.gh-token.txt
+.gh-repo.txt
+tsconfig.tsbuildinfo
+cloudflared.exe
+start.bat
+share.bat
+reset-data.bat
+使用说明.md

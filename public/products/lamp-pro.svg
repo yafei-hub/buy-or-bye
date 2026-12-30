@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs><linearGradient id="lamp-pro-b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3f2ee"/><stop offset="1" stop-color="#d8d6cf"/></linearGradient><radialGradient id="lamp-pro-g" cx="50%" cy="20%" r="80%"><stop offset="0" stop-color="#ffe08a" stop-opacity=".55"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient></defs>
+  
+  <ellipse cx="240" cy="270" rx="120" ry="11" fill="#1c2431" opacity=".10"/>
+  
+  <rect x="176" y="232" width="128" height="30" rx="15" fill="url(#lamp-pro-b)"/>
+  <rect x="226" y="96" width="16" height="142" rx="8" fill="url(#lamp-pro-b)"/>
+  <circle cx="234" cy="186" r="13" fill="#b6b3a8"/>
+  <g transform="rotate(-18 234 104)">
+    <rect x="150" y="76" width="168" height="40" rx="20" fill="url(#lamp-pro-b)"/>
+    <rect x="164" y="108" width="140" height="10" rx="5" fill="#fff3cf"/>
+  </g>
+  <path d="M156 128 L356 128 L410 262 L108 262 Z" fill="url(#lamp-pro-g)"/>
+  <circle cx="246" cy="118" r="10" fill="#ffe08a" opacity=".9"/>
+</svg>
